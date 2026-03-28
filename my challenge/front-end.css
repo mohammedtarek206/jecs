@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: rgb(91, 120, 129);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(24, 24, 80);
+    padding: 20px 50px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: bisque;
+}
+
+.logo2 {
+    font-size: 30px;
+    font-weight: bolder;
+    color: bisque;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: azure;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: rgb(33, 112, 112);
+}
+
+.s1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 50px;
+    max-width: 500px;
+}
+
+.s1 h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    background-color: rgb(63, 37, 156);
+    border-radius: 15px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 70px;
+    flex-wrap: wrap;
+}
+
+.s1-text {
+    background-color: rgb(16, 55, 83);
+    color: white;
+    padding: 35px;
+    border-radius: 10px;
+    width: auto;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgb(8, 8, 8);
+}
+
+.cards2 {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 40px 70px;
+    flex-wrap: wrap;
+}
+
+.text {
+    background-color: rgb(16, 55, 83);
+    color: white;
+    padding: 35px;
+    border-radius: 10px;
+    width: auto;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgb(8, 8, 8);
+}
+
+.s1-text button {
+    background-color: lightslategrey;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.s1-text button:hover {
+    background-color: tan;
+}
+
+.text button {
+    background-color: lightslategrey;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.text button:hover {
+    background-color: tan;
+}
+
+.s1-text a {
+    color: rgb(206, 173, 132);
+    font-size: 30px;
+    font-weight: 100px;
+    cursor: pointer;
+    display: block;
+}
+
+.s1-text a:hover {
+    color: rgb(167, 163, 194);
+}
+
+.s1-text p {
+    font-size: 25px;
+    color: rgb(148, 75, 148)
+}
+
+.s1-text h3 {
+    font-size: 20px;
+}
+
+.text a {
+    color: rgb(206, 173, 132);
+    font-size: 30px;
+    font-weight: 100px;
+    cursor: pointer;
+    display: block;
+}
+
+.text a:hover {
+    color: rgb(167, 163, 194);
+}
+
+.text p {
+    font-size: 25px;
+    color: rgb(148, 75, 148)
+}
+
+.text h3 {
+    font-size: 20px;
+}

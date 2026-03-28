@@ -1,0 +1,94 @@
+body {
+    background-image: url(../Msi/so.jpg);
+    background-size: cover;
+}
+
+h1 {
+    background-color: rgb(72, 107, 107);
+    width: 500px;
+    border-radius: 15px;
+    text-align: center;
+    margin: auto;
+}
+
+h1:hover {
+    background-color: darkcyan;
+    color: burlywood;
+}
+
+.box1 {
+    width: 850px;
+    height: 1100px;
+    background-color: rgb(74, 197, 197);
+    margin: auto;
+    border-radius: 15px;
+}
+
+.box2 {
+    width: 740px;
+    height: 350px;
+    background-image: url(../Msi/1000069158.jpg);
+    background-size: 740px;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    margin: auto;
+    padding-top: 30px;
+}
+
+.box3 {
+    width: 490px;
+    height: 290px;
+    background-image: url(../Msi/so.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: auto;
+    padding-top: 30px;
+    background-attachment: fixed;
+}
+
+.box4 {
+    width: 150px;
+    height: 150px;
+    background-image: url(../Msi/ss.jpg);
+    border-radius: 50%;
+    margin: auto;
+    padding: 40px;
+    background-attachment: fixed;
+}
+
+.box5 {
+    width: 650px;
+    height: 420px;
+    border: 2px solid whitesmoke;
+    margin: auto;
+    text-align: center;
+    background-image: url(../Msi/so.jpg);
+}
+
+.btn {
+    width: 80px;
+    height: 25px;
+    background-color: rgb(165, 164, 153);
+}
+
+.l1 {
+    color: azure;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.m {
+    width: 250px;
+    height: 70px;
+    border: 2px solid rgb(77, 108, 119);
+    text-emphasis: none;
+}
+
+.P {
+    font-size: 30px;
+}
+
+.hh {
+    border-radius: 15px;
+    border: 2px solid gray;
+}
